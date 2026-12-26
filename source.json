@@ -1,6 +1,21 @@
 {
   "owner": "int128",
   "repo": "wait-for-workflows-action",
-  "version": "",
-  "url": "https://github.com/int128/wait-for-workflows-action"
+  "version": "v1.116.0",
+  "commit_sha": "9751b600f645837c65c7de74a4e90aab28290bf0",
+  "url": "https://github.com/int128/wait-for-workflows-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "job": {
+    "env": {
+      "GITHUB_REPOSITORY": "int128/wait-for-workflows-action"
+    }
+  },
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/int128/wait-for-workflows-action/v1.116.0/sha256-ca429cd1dc72bf32228b7415c76ea49c331d6ba45cb83998160d4f6054bdc513.tar.gz",
+    "sha256": "ca429cd1dc72bf32228b7415c76ea49c331d6ba45cb83998160d4f6054bdc513",
+    "size_bytes": 1578370
+  }
 }
